@@ -4,7 +4,7 @@ SMS Gateway exposing a Rest API that is hosted on Raspberry Pi and is using a US
 # Requirements
 Raspberry Pi 4 2gb & USB Modem Dongle (in my case: Huawei 3565)
 
-#Setup Process
+# Setup Process
 - Burn to the SD Card the following os for your Raspberry Pi: Raspberry Pi OS Lite (64bit) - based on Debian 11 Bullseye
 - SSH to your Raspberry Pi and run the following commands:
 
@@ -17,7 +17,7 @@ sudo chmod +x setup.sh
 ./setup.sh
 ```
 
-#Test the Rest API
+# Test the Rest API
 
 URL: http://Raspberry_Pi_IP_v4/docs ==> example: http://192.168.1.x/docs 
 
